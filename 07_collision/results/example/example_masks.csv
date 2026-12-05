@@ -1,0 +1,6 @@
+example,erased_sites,erasure_rate,kl_pass,kl_diagonal,kl_off_diagonal,candidate_recovery_rate,K_within_collision_pairs,K_within_possible_pairs,K_within_collision_rate,K_between_collision_pairs,K_between_possible_pairs,K_between_collision_rate,K_patterns,K_max_configurations_per_pattern,Kc_within_collision_pairs,Kc_within_possible_pairs,Kc_within_collision_rate,Kc_between_collision_pairs,Kc_between_possible_pairs,Kc_between_collision_rate,Kc_patterns,Kc_max_configurations_per_pattern
+empty,0,0.0,True,True,True,1.0,31050,31050,1.0,48750,48750,1.0,1,400,0,31050,0.0,0,48750,0.0,400,1
+square,4,0.017777777777777778,True,True,True,1.0,3850,31050,0.12399355877616747,6318,48750,0.1296,9,64,0,31050,0.0,0,48750,0.0,400,1
+diagonal,15,0.06666666666666667,False,False,True,1.0,0,31050,0.0,0,48750,0.0,400,1,0,31050,0.0,0,48750,0.0,400,1
+one survivor,224,0.9955555555555555,False,False,False,0.0,0,31050,0.0,0,48750,0.0,400,1,8250,31050,0.26570048309178745,13182,48750,0.2704,4,144
+full,225,1.0,False,False,False,0.0,0,31050,0.0,0,48750,0.0,400,1,31050,31050,1.0,48750,48750,1.0,1,400

@@ -1,0 +1,58 @@
+{
+  "seed_pairs": {
+    "6-bit baseline": [
+      "000111",
+      "010101"
+    ],
+    "8-bit A": [
+      "00001111",
+      "01010101"
+    ],
+    "8-bit B": [
+      "00100111",
+      "00110011"
+    ],
+    "8-bit C": [
+      "00010111",
+      "00011101"
+    ],
+    "10-bit example": [
+      "0001100111",
+      "0001110011"
+    ]
+  },
+  "inflations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "max_work_mib": 192,
+  "direct_check_max_axis": 165,
+  "hole_seed_pair": "6-bit baseline",
+  "hole_target": 15,
+  "hole_target_mode": "axis_bits",
+  "hole_axis": 15,
+  "hole_inflations": 2,
+  "box_sides": [
+    4,
+    5
+  ],
+  "brute_box_side": 4,
+  "method": "exact cyclic frequencies; exact subset counts; KL cross-check",
+  "status": "completed",
+  "elapsed_seconds": 14.127350957831368
+}

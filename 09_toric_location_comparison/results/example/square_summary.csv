@@ -1,0 +1,3 @@
+code,max_correctable_square_side,max_square_area,max_square_area_fraction,correctable_rectangles
+fibonacci,4,16,0.07111111111111111,16
+toric,14,196,0.8711111111111112,196

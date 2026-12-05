@@ -1,0 +1,3 @@
+code,guaranteed_erased_sites,exact_maximum,example_of_failure
+fibonacci,1,True,"((0, 0), (0, 4))"
+toric,14,True,any full horizontal row

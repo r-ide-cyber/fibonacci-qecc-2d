@@ -1,0 +1,11 @@
+case,erased_sites,cyclic_row_span,cyclic_column_span,fibonacci_pass,fibonacci_diagonal,fibonacci_off_diagonal,toric_pass,toric_primal_winding,toric_dual_winding
+4×4 with one survivor,15,4,4,True,True,True,True,False,False
+3×5 rectangle,15,3,5,False,False,True,True,False,False
+Full horizontal row,15,1,15,False,False,True,False,True,True
+Diagonal (+),15,15,15,False,False,True,True,False,False
+Diagonal (−),15,15,15,False,False,True,False,True,True
+4×4 square,16,4,4,True,True,True,True,False,False
+"16 sites, one moved out",16,5,5,False,False,True,True,False,False
+5×5 square,25,5,5,False,False,True,True,False,False
+14×14 square,196,14,14,False,False,True,True,False,False
+Entire lattice,225,15,15,False,False,False,False,True,True

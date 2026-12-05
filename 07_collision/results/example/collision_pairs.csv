@@ -1,0 +1,101 @@
+example,region,alpha,beta,classification,collision_pairs,possible_pairs,collision_rate
+empty,K,AA,AA,within,25200,25200,1.0
+empty,K,AA,AB,between,16875,16875,1.0
+empty,K,AA,BA,between,16875,16875,1.0
+empty,K,AA,BB,between,5625,5625,1.0
+empty,K,AB,AB,within,2775,2775,1.0
+empty,K,AB,BA,between,5625,5625,1.0
+empty,K,AB,BB,between,1875,1875,1.0
+empty,K,BA,BA,within,2775,2775,1.0
+empty,K,BA,BB,between,1875,1875,1.0
+empty,K,BB,BB,within,300,300,1.0
+empty,Kc,AA,AA,within,0,25200,0.0
+empty,Kc,AA,AB,between,0,16875,0.0
+empty,Kc,AA,BA,between,0,16875,0.0
+empty,Kc,AA,BB,between,0,5625,0.0
+empty,Kc,AB,AB,within,0,2775,0.0
+empty,Kc,AB,BA,between,0,5625,0.0
+empty,Kc,AB,BB,between,0,1875,0.0
+empty,Kc,BA,BA,within,0,2775,0.0
+empty,Kc,BA,BB,between,0,1875,0.0
+empty,Kc,BB,BB,within,0,300,0.0
+square,K,AA,AA,within,3168,25200,0.12571428571428572
+square,K,AA,AB,between,2187,16875,0.1296
+square,K,AA,BA,between,2187,16875,0.1296
+square,K,AA,BB,between,729,5625,0.1296
+square,K,AB,AB,within,327,2775,0.11783783783783784
+square,K,AB,BA,between,729,5625,0.1296
+square,K,AB,BB,between,243,1875,0.1296
+square,K,BA,BA,within,327,2775,0.11783783783783784
+square,K,BA,BB,between,243,1875,0.1296
+square,K,BB,BB,within,28,300,0.09333333333333334
+square,Kc,AA,AA,within,0,25200,0.0
+square,Kc,AA,AB,between,0,16875,0.0
+square,Kc,AA,BA,between,0,16875,0.0
+square,Kc,AA,BB,between,0,5625,0.0
+square,Kc,AB,AB,within,0,2775,0.0
+square,Kc,AB,BA,between,0,5625,0.0
+square,Kc,AB,BB,between,0,1875,0.0
+square,Kc,BA,BA,within,0,2775,0.0
+square,Kc,BA,BB,between,0,1875,0.0
+square,Kc,BB,BB,within,0,300,0.0
+diagonal,K,AA,AA,within,0,25200,0.0
+diagonal,K,AA,AB,between,0,16875,0.0
+diagonal,K,AA,BA,between,0,16875,0.0
+diagonal,K,AA,BB,between,0,5625,0.0
+diagonal,K,AB,AB,within,0,2775,0.0
+diagonal,K,AB,BA,between,0,5625,0.0
+diagonal,K,AB,BB,between,0,1875,0.0
+diagonal,K,BA,BA,within,0,2775,0.0
+diagonal,K,BA,BB,between,0,1875,0.0
+diagonal,K,BB,BB,within,0,300,0.0
+diagonal,Kc,AA,AA,within,0,25200,0.0
+diagonal,Kc,AA,AB,between,0,16875,0.0
+diagonal,Kc,AA,BA,between,0,16875,0.0
+diagonal,Kc,AA,BB,between,0,5625,0.0
+diagonal,Kc,AB,AB,within,0,2775,0.0
+diagonal,Kc,AB,BA,between,0,5625,0.0
+diagonal,Kc,AB,BB,between,0,1875,0.0
+diagonal,Kc,BA,BA,within,0,2775,0.0
+diagonal,Kc,BA,BB,between,0,1875,0.0
+diagonal,Kc,BB,BB,within,0,300,0.0
+one survivor,K,AA,AA,within,0,25200,0.0
+one survivor,K,AA,AB,between,0,16875,0.0
+one survivor,K,AA,BA,between,0,16875,0.0
+one survivor,K,AA,BB,between,0,5625,0.0
+one survivor,K,AB,AB,within,0,2775,0.0
+one survivor,K,AB,BA,between,0,5625,0.0
+one survivor,K,AB,BB,between,0,1875,0.0
+one survivor,K,BA,BA,within,0,2775,0.0
+one survivor,K,BA,BB,between,0,1875,0.0
+one survivor,K,BB,BB,within,0,300,0.0
+one survivor,Kc,AA,AA,within,6732,25200,0.2671428571428571
+one survivor,Kc,AA,AB,between,4563,16875,0.2704
+one survivor,Kc,AA,BA,between,4563,16875,0.2704
+one survivor,Kc,AA,BB,between,1521,5625,0.2704
+one survivor,Kc,AB,AB,within,723,2775,0.26054054054054054
+one survivor,Kc,AB,BA,between,1521,5625,0.2704
+one survivor,Kc,AB,BB,between,507,1875,0.2704
+one survivor,Kc,BA,BA,within,723,2775,0.26054054054054054
+one survivor,Kc,BA,BB,between,507,1875,0.2704
+one survivor,Kc,BB,BB,within,72,300,0.24
+full,K,AA,AA,within,0,25200,0.0
+full,K,AA,AB,between,0,16875,0.0
+full,K,AA,BA,between,0,16875,0.0
+full,K,AA,BB,between,0,5625,0.0
+full,K,AB,AB,within,0,2775,0.0
+full,K,AB,BA,between,0,5625,0.0
+full,K,AB,BB,between,0,1875,0.0
+full,K,BA,BA,within,0,2775,0.0
+full,K,BA,BB,between,0,1875,0.0
+full,K,BB,BB,within,0,300,0.0
+full,Kc,AA,AA,within,25200,25200,1.0
+full,Kc,AA,AB,between,16875,16875,1.0
+full,Kc,AA,BA,between,16875,16875,1.0
+full,Kc,AA,BB,between,5625,5625,1.0
+full,Kc,AB,AB,within,2775,2775,1.0
+full,Kc,AB,BA,between,5625,5625,1.0
+full,Kc,AB,BB,between,1875,1875,1.0
+full,Kc,BA,BA,within,2775,2775,1.0
+full,Kc,BA,BB,between,1875,1875,1.0
+full,Kc,BB,BB,within,300,300,1.0

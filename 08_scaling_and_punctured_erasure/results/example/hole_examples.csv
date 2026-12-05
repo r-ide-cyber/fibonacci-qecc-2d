@@ -1,0 +1,7 @@
+example,erased_sites,projected_rows,projected_columns,cyclic_row_span,cyclic_column_span,diagonal_ok,off_diagonal_ok,kl_pass
+Solid 4×4,16,4,4,4,4,True,True,True
+Four healthy interior sites,12,4,4,4,4,True,True,True
+Short diagonal,4,4,4,4,4,True,True,True
+"Same count, wider diagonal",4,4,4,5,5,False,True,False
+5×5 with one healthy site,24,5,5,5,5,False,True,False
+"16 sites, one outside",16,5,5,5,5,False,True,False

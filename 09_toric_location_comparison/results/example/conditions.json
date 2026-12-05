@@ -1,0 +1,25 @@
+{
+  "N": 15,
+  "N_MODE": "axis_bits",
+  "seed_a": "000111",
+  "seed_b": "010101",
+  "inflations": 2,
+  "lattice_side": 15,
+  "sites": 225,
+  "physical_qubits": 450,
+  "logical_qubits": 2,
+  "windows": [
+    4,
+    5
+  ],
+  "toric_site_edges": "positive column and positive row outgoing edges",
+  "boundary": "periodic",
+  "erasure": "both qubits at each erased site",
+  "method": "exact Fibonacci KL and exact primal/dual Z2 homology; no Monte Carlo",
+  "allow_large_run": false,
+  "planned_masks": 470,
+  "estimated_work_bytes": 168609280,
+  "max_work_bytes": 268435456,
+  "status": "completed",
+  "elapsed_seconds": 2.1247417498379946
+}
