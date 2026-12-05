@@ -1,0 +1,3 @@
+label,seed,inflated_word,predicted_length,length,zeros,ones,unique_shifts
+A,000111,101010101101101,15,15,6,9,15
+B,010101,101011010110101,15,15,6,9,5

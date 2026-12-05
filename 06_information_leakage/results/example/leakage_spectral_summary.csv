@@ -1,0 +1,5 @@
+n_erased,erasure_rate,projected_rows,projected_columns,alpha,numerical_rank,entropy_bits,status
+36,0.16,6,6,AA,81,6.113129524261908,computed
+36,0.16,6,6,AB,45,5.378492857018316,computed
+36,0.16,6,6,BA,45,5.378492857018316,computed
+36,0.16,6,6,BB,25,4.643856189774724,computed

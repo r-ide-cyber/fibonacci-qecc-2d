@@ -1,0 +1,11 @@
+pattern,count,requested_count,count_matches,n_trials,p_kl,sampled,ci_low,ci_high
+Square,9,9,True,1,1.0,False,,
+Rectangle,8,9,False,1,1.0,False,,
+Horizontal line,9,9,True,1,0.0,False,,
+Vertical line,9,9,True,1,0.0,False,,
+Diagonal,9,9,True,1,0.0,False,,
+L shape,9,9,True,1,0.0,False,,
+Cross,9,9,True,1,0.0,False,,
+Separated patches,9,9,True,1,0.0,False,,
+Wrapped band,15,9,False,1,0.0,False,,
+Random,9,9,True,100,0.0,True,0.0,0.03699349820698568

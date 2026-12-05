@@ -1,0 +1,10 @@
+case,side,erased_sites,erasure_rate,axis_projection_x,axis_projection_y,diagonal_ok,off_diagonal_ok,kl_pass,published_side,guarantee_applies,status
+empty,0.0,0,0.0,0,0,True,True,True,3,True,evaluated
+single,1.0,1,0.0044444444444444444,1,1,True,True,True,3,True,evaluated
+square_2,2.0,4,0.017777777777777778,2,2,True,True,True,3,True,evaluated
+square_3,3.0,9,0.04,3,3,True,True,True,3,True,evaluated
+paper_square,3.0,9,0.04,3,3,True,True,True,3,True,evaluated
+above_paper_1,4.0,16,0.07111111111111111,4,4,True,True,True,3,False,evaluated
+above_paper_2,5.0,25,0.1111111111111111,5,5,False,True,False,3,False,evaluated
+diagonal,,15,0.06666666666666667,15,15,False,True,False,3,False,evaluated
+full,,225,1.0,15,15,False,False,False,3,False,evaluated

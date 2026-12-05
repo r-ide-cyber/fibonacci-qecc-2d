@@ -1,0 +1,4 @@
+axis_length,lattice_sites,inflations,maximum_square_side,maximum_square_area,maximum_area_fraction,paper_nominal_side,guarantee_applicable,theory_guaranteed_side,theory_area_fraction,guaranteed_square_kl_pass
+9,81,1,2,4,0.04938271604938271,2,True,2,0.04938271604938271,True
+15,225,2,4,16,0.07111111111111111,3,True,3,0.04,True
+24,576,3,7,49,0.08506944444444445,4,True,4,0.027777777777777776,True

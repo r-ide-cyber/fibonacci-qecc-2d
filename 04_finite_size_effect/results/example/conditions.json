@@ -1,0 +1,91 @@
+{
+  "N": 15,
+  "N_MODE": "axis_bits",
+  "actual_target_units": 15,
+  "Lx": 15,
+  "Ly": 15,
+  "sites": 225,
+  "physical_qubits": 450,
+  "inflations": 2,
+  "seed_a": "000111",
+  "seed_b": "010101",
+  "n_trials": 100,
+  "random_seed": 42,
+  "erasure_rates": [
+    0.0,
+    0.05,
+    0.1,
+    0.15000000000000002,
+    0.2,
+    0.25,
+    0.30000000000000004,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "tol": 1e-10,
+  "allow_large_run": false,
+  "save_results": true,
+  "save_figures": true,
+  "erasure_conditions": "N_LIST の格子ごとの全正方形と形状・分布別の比較",
+  "boundary": "periodic in both axes",
+  "method": "exact integer counts and independently projected separable partial trace",
+  "N_LIST": [
+    9,
+    15,
+    24
+  ],
+  "comparison_sizes": [
+    {
+      "L": 9,
+      "n": 1
+    },
+    {
+      "L": 15,
+      "n": 2
+    },
+    {
+      "L": 24,
+      "n": 3
+    }
+  ],
+  "planned_masks": 6346,
+  "estimated_work_bytes": 197416960,
+  "max_work_bytes": 268435456,
+  "scan_sizes": [
+    {
+      "target": 9,
+      "axis_length": 9,
+      "inflations": 1,
+      "sites": 81
+    },
+    {
+      "target": 15,
+      "axis_length": 15,
+      "inflations": 2,
+      "sites": 225
+    },
+    {
+      "target": 24,
+      "axis_length": 24,
+      "inflations": 3,
+      "sites": 576
+    }
+  ],
+  "projection_pool": "fixed-count uniform, pooled across the listed site counts",
+  "random_stream": "SeedSequence([random_seed, inflations, axis_length])",
+  "confidence_interval": "Wilson 95% within each sampling condition",
+  "status": "completed",
+  "elapsed_seconds": 4.908843082841486
+}

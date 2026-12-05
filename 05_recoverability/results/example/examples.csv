@@ -1,0 +1,5 @@
+pattern,requested_erasure_rate,trial,erased_sites,erasure_rate,candidate_recovery_rate,classical_all_recovered,configurations,unique_configurations,uniquely_labeled_configurations,logical_only_configurations,row_column_complete,kl_pass,kl_diagonal,kl_off_diagonal,classification
+empty,0.0,0,0,0.0,1.0,True,400,400,400,0,True,True,True,True,1
+diagonal,0.06666666666666667,0,15,0.06666666666666667,1.0,True,400,400,400,0,True,False,False,True,2
+full row,0.06666666666666667,0,15,0.06666666666666667,1.0,True,400,400,400,0,False,False,False,True,2
+full,1.0,0,225,1.0,0.0,False,400,0,0,0,False,False,False,False,4

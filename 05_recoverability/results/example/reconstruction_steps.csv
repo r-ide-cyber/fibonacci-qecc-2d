@@ -1,0 +1,61 @@
+example,axis,index,row_column_value,candidate_values,axis_candidates
+diagonal,vertical,0,1.0,1,1
+diagonal,vertical,1,0.0,0,1
+diagonal,vertical,2,1.0,1,1
+diagonal,vertical,3,0.0,0,1
+diagonal,vertical,4,1.0,1,1
+diagonal,vertical,5,0.0,0,1
+diagonal,vertical,6,1.0,1,1
+diagonal,vertical,7,0.0,0,1
+diagonal,vertical,8,1.0,1,1
+diagonal,vertical,9,1.0,1,1
+diagonal,vertical,10,0.0,0,1
+diagonal,vertical,11,1.0,1,1
+diagonal,vertical,12,1.0,1,1
+diagonal,vertical,13,0.0,0,1
+diagonal,vertical,14,1.0,1,1
+diagonal,horizontal,0,1.0,1,1
+diagonal,horizontal,1,0.0,0,1
+diagonal,horizontal,2,1.0,1,1
+diagonal,horizontal,3,0.0,0,1
+diagonal,horizontal,4,1.0,1,1
+diagonal,horizontal,5,0.0,0,1
+diagonal,horizontal,6,1.0,1,1
+diagonal,horizontal,7,0.0,0,1
+diagonal,horizontal,8,1.0,1,1
+diagonal,horizontal,9,1.0,1,1
+diagonal,horizontal,10,0.0,0,1
+diagonal,horizontal,11,1.0,1,1
+diagonal,horizontal,12,1.0,1,1
+diagonal,horizontal,13,0.0,0,1
+diagonal,horizontal,14,1.0,1,1
+full row,vertical,0,,1,1
+full row,vertical,1,0.0,0,1
+full row,vertical,2,1.0,1,1
+full row,vertical,3,0.0,0,1
+full row,vertical,4,1.0,1,1
+full row,vertical,5,0.0,0,1
+full row,vertical,6,1.0,1,1
+full row,vertical,7,0.0,0,1
+full row,vertical,8,1.0,1,1
+full row,vertical,9,1.0,1,1
+full row,vertical,10,0.0,0,1
+full row,vertical,11,1.0,1,1
+full row,vertical,12,1.0,1,1
+full row,vertical,13,0.0,0,1
+full row,vertical,14,1.0,1,1
+full row,horizontal,0,1.0,1,1
+full row,horizontal,1,0.0,0,1
+full row,horizontal,2,1.0,1,1
+full row,horizontal,3,0.0,0,1
+full row,horizontal,4,1.0,1,1
+full row,horizontal,5,0.0,0,1
+full row,horizontal,6,1.0,1,1
+full row,horizontal,7,0.0,0,1
+full row,horizontal,8,1.0,1,1
+full row,horizontal,9,1.0,1,1
+full row,horizontal,10,0.0,0,1
+full row,horizontal,11,1.0,1,1
+full row,horizontal,12,1.0,1,1
+full row,horizontal,13,0.0,0,1
+full row,horizontal,14,1.0,1,1
